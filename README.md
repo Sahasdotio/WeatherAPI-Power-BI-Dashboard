@@ -28,6 +28,7 @@ This project demonstrates **API integration, data transformation in Power BI, an
  ┣ 📄 README.md              # Project documentation
  ┣ 📄 WeatherDashboard.pbit  # Power BI template file
  ┣ 📄 WeatherDashboard.pdf   # Exported PDF of dashboard
+ ┣ 📄 Sample_Screenshot.png  # Sample Screenshot
  ┣ 📁 resources              # Design assets
  ┃ ┣ 📁 backgrounds          # Dashboard background images
  ┃ ┗ 📁 icons                # Weather icons
